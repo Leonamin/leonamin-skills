@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Fetch"
+  short_description: "Read X posts, threads, Articles, images, and video"
+  default_prompt: "Use $x-fetch to read this X post and its thread: <URL>"
