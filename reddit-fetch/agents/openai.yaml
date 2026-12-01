@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Fetch"
+  short_description: "Read Reddit posts, comments, galleries, and video"
+  default_prompt: "Use $reddit-fetch to read this Reddit post and its comments: <URL>"
