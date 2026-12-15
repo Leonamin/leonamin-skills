@@ -24,7 +24,6 @@
 - `ui-copy-trim`: 웹·앱 UI의 불필요한 설명 문구, 중복 소제목, Botsplaining과 면책 꼬리말 정리.
 - `use-goodcase-ui`: 동봉된 Goodcase UI 컴포넌트·스타일·토큰·동작 계약을 프로젝트에 적용.
 - `ux-solve`: 실제 제품의 UX 문제를 사례·화면·코드로 진단하고 개선·검증 결과를 기록.
-- `wiki`: 위키 지식 탐색과 요청된 기록·갱신·초기 설정.
 - `x-fetch`: X 게시글 검색·읽기, 타래·인용·Article 복원, 이미지와 영상 프레임 확인.
 
 ## Install
@@ -46,7 +45,7 @@ pnpm dlx skills add Leonamin/leonamin-skills -g -a codex --skill '*' -y
 특정 스킬만 설치하려면 `--skill`에 이름을 지정한다.
 
 ```sh
-pnpm dlx skills add Leonamin/leonamin-skills -g -a codex --skill code-review wiki -y
+pnpm dlx skills add Leonamin/leonamin-skills -g -a codex --skill code-review -y
 ```
 
 `-g`를 빼면 현재 프로젝트에만 설치한다. 다른 도구는 `-a`에 `claude-code`, `opencode`, `reasonix`, `antigravity` 등을 지정한다. 여러 도구를 함께 지정할 수도 있다. 설치 후 에이전트에 스킬 이름과 수행할 작업을 요청한다.
