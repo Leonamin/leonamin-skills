@@ -20,6 +20,7 @@
 - `manage-storybook`: Storybook 생성과 스토리 분류·상태·인터랙션·실행 환경 관리.
 - `reddit-fetch`: Reddit 게시글 검색·읽기, 댓글 맥락, 갤러리와 영상 프레임 확인.
 - `standardize-interactive-components`: 웹 인터랙션 컴포넌트 통합과 프로젝트 정책 기반 재발 방지 검사.
+- `threads-fetch`: 공개 Threads 게시글의 본문·사진·동영상을 임시 폴더나 지정한 위치에 저장.
 - `ui-before-after-sketch`: 구현 전 HTML/CSS Before·After 시안, 상태별 보기와 모션 배속 재생.
 - `ui-copy-trim`: 웹·앱 UI의 불필요한 설명 문구, 중복 소제목, Botsplaining과 면책 꼬리말 정리.
 - `use-goodcase-ui`: 동봉된 Goodcase UI 컴포넌트·스타일·토큰·동작 계약을 프로젝트에 적용.
